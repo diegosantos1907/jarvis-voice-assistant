@@ -1,4 +1,13 @@
-# Jarvis Voice Assistant
+# Jarvis Voice Assistant 🤖
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+(https://colab.research.google.com/github/diegosantos1907/jarvis-voice-assistant/blob/main/jarvis_voice_assistant.ipynb)
+
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![OpenAI](https://img.shields.io/badge/OpenAI-API-green)
+![Whisper](https://img.shields.io/badge/Whisper-SpeechToText-purple)
+![gTTS](https://img.shields.io/badge/gTTS-TextToSpeech-orange)
+![Google Colab](https://img.shields.io/badge/Google-Colab-yellow)
 
 Assistente de voz desenvolvido em Python utilizando **Whisper**, **ChatGPT** e **Google Text-to-Speech (gTTS)**.
 
